@@ -1,0 +1,77 @@
+{
+  "manifestVersion": 1,
+  "apiVersion": 1,
+  "version": "1.0.0",
+  "author": {
+    "name": "Tenon Studio",
+    "url": "https://tenonstudio.github.io/"
+  },
+  "homepage": "https://github.com/tenonstudio/bubble-extensions",
+  "minBubbleVersion": "0.3.0",
+  "id": "com.tenonstudio.bubble.case-converter",
+  "name": "Case Converter",
+  "description": "Convert selected text between uppercase, lowercase, and title case.",
+  "icon": "textformat",
+  "categories": [
+    "text"
+  ],
+  "keywords": [
+    "case",
+    "uppercase",
+    "lowercase",
+    "title"
+  ],
+  "permissions": [
+    "clipboard.write"
+  ],
+  "actions": [
+    {
+      "id": "uppercase",
+      "title": "UPPERCASE",
+      "icon": "textformat",
+      "input": [
+        "text"
+      ],
+      "run": {
+        "type": "javascript",
+        "entry": "main.js",
+        "function": "uppercase"
+      },
+      "output": "paste",
+      "timeout": 10,
+      "description": "Convert the selection to uppercase."
+    },
+    {
+      "id": "lowercase",
+      "title": "lowercase",
+      "icon": "textformat",
+      "input": [
+        "text"
+      ],
+      "run": {
+        "type": "javascript",
+        "entry": "main.js",
+        "function": "lowercase"
+      },
+      "output": "paste",
+      "timeout": 10,
+      "description": "Convert the selection to lowercase."
+    },
+    {
+      "id": "title-case",
+      "title": "Title Case",
+      "icon": "textformat",
+      "input": [
+        "text"
+      ],
+      "run": {
+        "type": "javascript",
+        "entry": "main.js",
+        "function": "titleCase"
+      },
+      "output": "paste",
+      "timeout": 10,
+      "description": "Capitalize the first letter of each word."
+    }
+  ]
+}

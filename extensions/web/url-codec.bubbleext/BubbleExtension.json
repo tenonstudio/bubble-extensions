@@ -1,0 +1,61 @@
+{
+  "manifestVersion": 1,
+  "apiVersion": 1,
+  "version": "1.0.0",
+  "author": {
+    "name": "Tenon Studio",
+    "url": "https://tenonstudio.github.io/"
+  },
+  "homepage": "https://github.com/tenonstudio/bubble-extensions",
+  "minBubbleVersion": "0.3.0",
+  "id": "com.tenonstudio.bubble.url-codec",
+  "name": "URL Codec",
+  "description": "Percent-encode or decode selected text for URLs.",
+  "icon": "link",
+  "categories": [
+    "web"
+  ],
+  "keywords": [
+    "url",
+    "percent",
+    "encode",
+    "decode"
+  ],
+  "permissions": [
+    "clipboard.write"
+  ],
+  "actions": [
+    {
+      "id": "encode",
+      "title": "URL Encode",
+      "icon": "link",
+      "input": [
+        "text"
+      ],
+      "run": {
+        "type": "javascript",
+        "entry": "main.js",
+        "function": "encode"
+      },
+      "output": "paste",
+      "timeout": 10,
+      "description": "Percent-encode the selection for use in a URL."
+    },
+    {
+      "id": "decode",
+      "title": "URL Decode",
+      "icon": "link",
+      "input": [
+        "text"
+      ],
+      "run": {
+        "type": "javascript",
+        "entry": "main.js",
+        "function": "decode"
+      },
+      "output": "paste",
+      "timeout": 10,
+      "description": "Decode percent-encoded URL text."
+    }
+  ]
+}

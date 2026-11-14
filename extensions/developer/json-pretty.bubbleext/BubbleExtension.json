@@ -1,0 +1,44 @@
+{
+  "manifestVersion": 1,
+  "apiVersion": 1,
+  "version": "1.0.0",
+  "author": {
+    "name": "Tenon Studio",
+    "url": "https://tenonstudio.github.io/"
+  },
+  "homepage": "https://github.com/tenonstudio/bubble-extensions",
+  "minBubbleVersion": "0.3.0",
+  "id": "com.tenonstudio.bubble.json-pretty",
+  "name": "JSON Pretty",
+  "description": "Pretty-print JSON from the selection.",
+  "icon": "curlybraces",
+  "categories": [
+    "developer"
+  ],
+  "keywords": [
+    "json",
+    "format",
+    "developer"
+  ],
+  "permissions": [
+    "clipboard.write"
+  ],
+  "actions": [
+    {
+      "id": "pretty",
+      "title": "Pretty JSON",
+      "icon": "curlybraces",
+      "input": [
+        "text"
+      ],
+      "run": {
+        "type": "javascript",
+        "entry": "main.js",
+        "function": "pretty"
+      },
+      "output": "paste",
+      "timeout": 10,
+      "description": "Format the selection with two-space indentation."
+    }
+  ]
+}
