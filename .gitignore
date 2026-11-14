@@ -1,3 +1,5 @@
 .DS_Store
 *.bubbleextz
 .build/
+__pycache__/
+*.pyc
