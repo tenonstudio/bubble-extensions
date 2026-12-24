@@ -1,6 +1,6 @@
 # Bubble Extensions
 
-Community-maintained native extensions for [Bubble](https://tenonstudio.github.io/apps/bubble/).
+Community-maintained native extensions for [Bubble](https://bubble.tenonstudio.org/).
 
 > **Warning**
 > Extensions run local code with the permissions they declare. Review every extension before installing it. Never install extensions from an untrusted source, and never share passwords, tokens, or cookies in an extension package.
@@ -26,7 +26,7 @@ Each extension is a `.bubbleext` directory containing a `BubbleExtension.json`, 
 
 ## Install
 
-1. Install [Bubble](https://tenonstudio.github.io/apps/bubble/).
+1. Install [Bubble](https://bubble.tenonstudio.org/).
 2. Open **Actions** in Bubble settings.
 3. Choose **Install…**, then select an extension folder such as `extensions/text/case-converter.bubbleext`.
 4. Alternatively, drag the `.bubbleext` folder onto Bubble.

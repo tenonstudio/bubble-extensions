@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://tenonstudio.github.io/apps/bubble/schema/bubble-extension.schema.json",
+  "$id": "https://bubble.tenonstudio.org/schema/bubble-extension.schema.json",
   "title": "BubbleExtension.json",
   "description": "Manifest for a native Bubble extension package.",
   "type": "object",

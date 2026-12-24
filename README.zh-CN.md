@@ -1,6 +1,6 @@
 # Bubble 扩展仓库
 
-[Bubble](https://tenonstudio.github.io/apps/bubble/) 的社区原生扩展集合。
+[Bubble](https://bubble.tenonstudio.org/) 的社区原生扩展集合。
 
 > **警告**
 > 扩展会以声明的权限在本机执行代码。安装前请先阅读扩展内容。不要安装来源不明的扩展，也不要在扩展中填写密码、token 或 cookie。
@@ -26,7 +26,7 @@ Scripts/           本地校验脚本
 
 ## 安装
 
-1. 安装 [Bubble](https://tenonstudio.github.io/apps/bubble/)。
+1. 安装 [Bubble](https://bubble.tenonstudio.org/)。
 2. 打开 Bubble 设置中的 **操作** 页。
 3. 点击 **安装…**，选择类似 `extensions/text/case-converter.bubbleext` 的扩展目录。
 4. 也可以把 `.bubbleext` 目录直接拖到 Bubble 上。

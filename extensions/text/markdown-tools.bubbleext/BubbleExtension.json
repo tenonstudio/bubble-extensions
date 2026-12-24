@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "author": {
     "name": "Tenon Studio",
-    "url": "https://tenonstudio.github.io/"
+    "url": "https://bubble.tenonstudio.org/"
   },
   "homepage": "https://github.com/tenonstudio/bubble-extensions",
   "minBubbleVersion": "0.3.0",
