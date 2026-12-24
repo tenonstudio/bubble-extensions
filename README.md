@@ -18,7 +18,7 @@ extensions/
 ├── developer/     # JSON and developer utilities
 └── productivity/  # counting and everyday helpers
 schema/            # BubbleExtension.json JSON Schema
-docs/              # authoring and installation notes
+Docs/              # authoring and installation notes
 Scripts/           # local validation
 ```
 

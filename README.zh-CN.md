@@ -18,7 +18,7 @@ extensions/
 ├── developer/     JSON 与开发工具
 └── productivity/  计数与日常工具
 schema/            BubbleExtension.json JSON Schema
-docs/              扩展编写与安装说明
+Docs/              扩展编写与安装说明
 Scripts/           本地校验脚本
 ```
 
